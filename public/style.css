@@ -1,0 +1,30 @@
+body{
+    margin-left:20px
+}
+.text{
+    background-color :aliceblue;
+    padding:20px;
+    border-radius:16px;
+    display:inline-block;
+    .text p {
+    text-transform: uppercase;
+}
+
+}
+
+
+
+.msg{
+    background-color:dodgerblue;
+    color:white;
+     padding:5px 15px;
+    border-radius:16px;
+}
+
+.button{
+    background-color:rgb(241, 249, 255);
+    color:rgb(18, 2, 2);
+    padding : 10px;
+    border-radius:12px;
+
+}

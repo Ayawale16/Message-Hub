@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Texting </title>
+    <link rel="stylesheet" href="/style.css">
+   
+</head>
+<body>
+    <h2> Welcome to Texting</h2>
+<form method="GET" action="/texts/new">
+    <button class="button"> New Text</button>
+    <br>
+     <br>
+</form>
+    
+    <%for (let text of texts){%>
+    <div class ="text">
+        <p> From: <%= text.name.toUpperCase()%> </p>
+        <div class="msg">
+            <p><%=text.msg%></p>
+            
+        </div>
+
+    </div>
+    <br>
+    <br>
+<%}%>
+  
+</body>
+</html>
+
